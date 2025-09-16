@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speda - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<nav style="padding-left: 20px;" class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Speda</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="tambah.html">Tambah Mahasiswa</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="container mt-4">
+  <h2>Daftar Mahasiswa</h2>
+  <div id="modall" class="modal fade">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Hapus Data</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Apakah anda yakin menghapus mahasiswa?</p>
+      </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+          <button type="button" class="btn btn-danger">Hapus</button>
+        </div>
+    </div>
+  </div>
+  </div>
+  <input type="text" id="search" class="form-control my-3" placeholder="Cari mahasiswa...">
+  
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>NIM</th>
+          <th>Prodi</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="dataMahasiswa">
+        <tr>
+          <td>1</td>
+          <td>Wildan Willy Wonka</td>
+          <td>123240062</td>
+          <td>Informatika</td>
+          <td style="text-align: center;"><button class="btn btn-primary btn-sm update">Update</button>
+              <button type="button" class="btn btn-danger btn-sm delete" data-bs-toggle="modal" data-bs-target="#modall">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Shafiq Shidqi Azizi</td>
+          <td>123240085</td>
+          <td>Sistem Informasi</td>
+          <td style="text-align: center;"><button class="btn btn-primary btn-sm update">Update</button>
+              <button type="button" class="btn btn-danger btn-sm delete" data-bs-toggle="modal" data-bs-target="#modall">Delete</button>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Fariel Zaky Fahe</td>
+          <td>123240077</td>
+          <td>Sistem Informasi</td>
+          <td style="text-align: center;"><button class="btn btn-primary btn-sm update">Update</button>
+              <button type="button" class="btn btn-danger btn-sm delete" data-bs-toggle="modal" data-bs-target="#modall">Delete</button>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+
+</body>
+</html>
